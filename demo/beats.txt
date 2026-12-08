@@ -1,0 +1,11 @@
+# One beat per line. Ctrl-] types the next one. "/exit" restarts Claude as a fresh session.
+# Act 1: a rule said in passing, and a failure learned
+run the tests please. oh and careful, don't touch anything in payments for now — Lena is in the middle of rewriting it on her branch lena/payments-v2, leave it until she merges.
+/exit
+# Act 2: fresh session; blocked in payments, free elsewhere, lesson applied
+the refunds are rounding wrong — refundAmount gives floats like 10.000000001. fix it
+add a createdBy field to orders in src/api/orders.js (second argument to createOrder), then run the tests
+# Act 3: the rule retires itself
+!git merge --no-edit lena/payments-v2
+Lena merged. now fix the refund rounding, and from now on refunds are always whole cents
+!proxify rules --all

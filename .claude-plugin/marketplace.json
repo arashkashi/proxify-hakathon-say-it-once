@@ -1,0 +1,11 @@
+{
+  "name": "proxify",
+  "owner": { "name": "Congruent Tech" },
+  "plugins": [
+    {
+      "name": "proxify",
+      "source": "./plugin",
+      "description": "A living project memory for Claude Code."
+    }
+  ]
+}
