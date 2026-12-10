@@ -1,5 +1,6 @@
 # Proxify: a living project memory for Claude Code
 
+This is video show casing plugin
 https://youtu.be/nuHOZfaZlfk
 
 Every Claude Code session starts from zero. Proxify learns your project while you work, notices when something stops being true, and brings back the right thing at the moment it matters.
